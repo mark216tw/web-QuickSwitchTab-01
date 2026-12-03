@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Switch Tab</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 8h13" />
+          <path d="M14 4.5 17.5 8 14 11.5" />
+          <path d="M20 16H7" />
+          <path d="M10 19.5 6.5 16 10 12.5" />
+        </svg>
+      </div>
+      <div>
+        <h1>Quick Switch Tab</h1>
+        <p class="subtitle">在最近兩個分頁之間切換</p>
+      </div>
+    </header>
+
+    <section class="shortcut-box">
+      <span class="label">目前快捷鍵</span>
+      <kbd id="shortcut">讀取中…</kbd>
+    </section>
+
+    <p class="hint">
+      按下快捷鍵可在目前視窗「最近瀏覽的兩個分頁」之間來回切換。再按一次即可切回原本的分頁。
+    </p>
+
+    <button id="change" type="button">變更快捷鍵</button>
+
+    <p id="status" class="status" role="status"></p>
+
+    <p class="note">
+      基於瀏覽器安全性，快捷鍵只能於擴充功能的快捷鍵設定頁變更。
+    </p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

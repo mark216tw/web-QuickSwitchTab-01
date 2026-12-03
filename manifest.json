@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Switch Tab",
+  "version": "1.0.0",
+  "description": "使用 Alt+Q 在目前視窗最近瀏覽的兩個分頁之間快速切換，快捷鍵可自行變更。",
+  "permissions": ["storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "switch-recent-tab": {
+      "suggested_key": {
+        "default": "Alt+Q",
+        "mac": "Alt+Q"
+      },
+      "description": "切換到上一個最近瀏覽的分頁"
+    }
+  },
+  "action": {
+    "default_title": "Quick Switch Tab",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
